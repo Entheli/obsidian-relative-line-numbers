@@ -1,0 +1,10 @@
+.relative-line-numbers-gutter .cm-gutterElement {
+  min-width: 2.5em;
+  padding: 0 0.5em 0 0.25em;
+  text-align: right;
+  color: var(--text-faint);
+}
+
+.relative-line-numbers-gutter .cm-gutterElement:first-child {
+  color: var(--text-muted);
+}

@@ -1,0 +1,9 @@
+{
+  "id": "relative-line-numbers",
+  "name": "Relative Line Numbers",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Shows Vim-style relative line numbers in the editor.",
+  "author": "Local plugin",
+  "isDesktopOnly": false
+}
